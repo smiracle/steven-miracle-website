@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "animate.css";
-import ProjectLink from "./ProjectLink.js";
+import ProjectLink from "./ProjectLink";
 import gitIcon from "../assets/img/svg-git.svg";
 import githubIcon from "../assets/img/svg-github.svg";
 import bitbucketIcon from "../assets/img/svg-bitbucket3.svg";
