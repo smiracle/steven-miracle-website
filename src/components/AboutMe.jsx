@@ -1,4 +1,3 @@
-import "react-multi-carousel/lib/styles.css";
 import Col from "react-bootstrap/Col";
 import Row from "react-bootstrap/Row";
 import me from "../assets/img/me.jpg";
