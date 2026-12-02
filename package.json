@@ -15,7 +15,7 @@
   "scripts": {
     "predeploy": "npm run build",
     "add-domain": "echo stevenmiracle.com > dist/CNAME",
-    "deploy": "npm run add-domain && gh-pages -b master -d dist",
+    "deploy": "npm run add-domain && gh-pages -b gh-pages -d dist",
     "start": "vite",
     "dev": "vite",
     "build": "vite build",
