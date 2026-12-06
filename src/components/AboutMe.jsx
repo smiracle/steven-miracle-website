@@ -1,6 +1,6 @@
 import Col from "react-bootstrap/Col";
 import Row from "react-bootstrap/Row";
-import me from "../assets/img/me.jpg";
+import me from "../assets/img/me2.jpg";
 import TrackVisibility from "react-on-screen";
 
 const AboutMe = () => {
