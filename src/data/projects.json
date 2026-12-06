@@ -1,0 +1,231 @@
+[
+  {
+    "type": "app",
+    "title": "Fake Shop",
+    "year": "2022",
+    "description": "A fake online retail store, uses a proxy API and remote DB",
+    "imgUrl": "../project-images/FakeShop.png",
+    "tools": ["React", "Express JS", "MongoDB", "Redux"],
+    "externalUrl": "https://fakeshop-3fbn.onrender.com/",
+    "youtubeUrl": "https://youtu.be/hXMhZcbz9vY",
+    "githubUrl": "https://github.com/smiracle/fakeshop"
+  },
+  {
+    "type": "app",
+    "title": "Video Game Price Lookup",
+    "year": "2023",
+    "description": "Android app for real video game price lookup",
+    "imgUrl": "../project-images/GameCollectReact.png",
+    "tools": ["React Native", "Typescript"],
+    "androidUrl": "https://www.upload-apk.com/eaLLN1xDtY4VwUU",
+    "youtubeUrl": "https://youtu.be/tP6vZUNlBRM",
+    "githubUrl": "https://github.com/smiracle/GameCollectReact"
+  },
+  {
+    "type": "app",
+    "title": "Infinite Chatbot",
+    "year": "2023",
+    "description": "Input the names of two people or characters to start a conversation",
+    "imgUrl": "../project-images/InfiniteChatbot.png",
+    "tools": ["GPT-3", "Open AI API", "Typescript", "Express"],
+    "youtubeUrl": "https://youtu.be/c-XNTeXzHqk",
+    "externalUrl": "https://chatgpt-experiment.onrender.com/",
+    "githubUrl": "https://github.com/smiracle/chatgpt-experiment"
+  },
+  {
+    "type": "app",
+    "title": "E-Movies",
+    "year": "2022",
+    "description": "E-commerce site for movies, uses fake SQL data, hosted by Azure",
+    "imgUrl": "../project-images/EMovies.png",
+    "tools": [".Net", "SQL", "Azure"],
+    "bitbucketUrl": "https://bitbucket.org/smiracle/emovies/src/master/",
+    "youtubeUrl": "https://youtu.be/WdsQtkx8Ue4"
+  },
+  {
+    "type": "app",
+    "title": "Machine Learning: Snake",
+    "year": "2023",
+    "description": "ML app that uses reinforcement to iteratively learn how to play the game 'Snake'",
+    "imgUrl": "../project-images/Snake.png",
+    "tools": ["Tensorflow", "Python", "Conda", "PyTorch", "Pygame"],
+    "youtubeUrl": "https://youtu.be/5Dgjxb39j1o",
+    "githubUrl": "https://github.com/smiracle/snake-pytorch-experiment"
+  },
+  {
+    "type": "app",
+    "title": "D&D Search",
+    "year": "2022",
+    "description": "Search web app for a tabletop game with a responsive UI",
+    "imgUrl": "../project-images/DnDSearch.png",
+    "tools": ["TypeScript", "React", "Netlify"],
+    "externalUrl": "https://react-dungeons-and-dragons.netlify.app/",
+    "bitbucketUrl": "https://bitbucket.org/smiracle/reactdndapp/src/master/"
+  },
+  {
+    "type": "tool",
+    "title": "Interview Questions App",
+    "year": "2024",
+    "description": "Android app for studying technical questions (WIP)",
+    "imgUrl": "../project-images/InterviewQuestions.png",
+    "tools": ["TypeScript", "React Native", "Node", "Python", "Shell"],
+    "androidUrl": "https://upload-apk.com/en/lJ1SUWaZS7urQaY",
+    "githubUrl": "https://github.com/smiracle/interview-questions"
+  },
+  {
+    "type": "tool",
+    "title": "Price Charting Web Scraper",
+    "year": "2023",
+    "description": "Web scraper that gathers video game pricing data",
+    "imgUrl": "../project-images/PriceChartingScraper.png",
+    "tools": ["Python", "Selenium"],
+    "bitbucketUrl": "https://bitbucket.org/smiracle/pricechartingscrapertool/src/master/"
+  },
+  {
+    "type": "tool",
+    "title": "Todo List",
+    "year": "2022",
+    "description": "Persistent todo list",
+    "imgUrl": "../project-images/TodoList.png",
+    "tools": ["Express JS", "MongoDB", "Heroku"],
+    "externalUrl": "https://calm-cliffs-84232.herokuapp.com/",
+    "bitbucketUrl": "https://bitbucket.org/smiracle/todo-list/src/master/"
+  },
+  {
+    "type": "tool",
+    "title": "Workflow Ticket App",
+    "year": "2022",
+    "description": "Ticket system front-end for task management",
+    "imgUrl": "../project-images/Tickets.png",
+    "tools": ["TypeScript", "React", "Heroku"],
+    "externalUrl": "https://miracle-react-ticket-app.herokuapp.com/",
+    "bitbucketUrl": "https://bitbucket.org/smiracle/reacttickets/src/master/"
+  },
+  {
+    "type": "game",
+    "title": "Minesweeper",
+    "year": "2024",
+    "description": "Web-based clone of Minesweeper",
+    "imgUrl": "../project-images/Minesweeper.png",
+    "tools": ["React", "Typescript", "Heroku"],
+    "githubUrl": "https://github.com/smiracle/minesweeper",
+    "externalUrl": "https://minesweeper-react-2c76f7e4ea74.herokuapp.com/"
+  },
+  {
+    "type": "game",
+    "title": "Blunky",
+    "year": "2021",
+    "description": "Roguelike created in 1 week for game jam",
+    "imgUrl": "../project-images/Blunky.png",
+    "tools": ["Unity"],
+    "bitbucketUrl": "https://bitbucket.org/smiracle/blunky/src/master/",
+    "itchUrl": "https://stemir.itch.io/blunky"
+  },
+  {
+    "type": "game",
+    "title": "One Second",
+    "year": "2019",
+    "description": "Platformer created in 36 hours for game jam",
+    "imgUrl": "../project-images/OneSecond.png",
+    "tools": ["Unity", "Gimp"],
+    "bitbucketUrl": "https://bitbucket.org/smiracle/onlyonesecond",
+    "itchUrl": "https://stemir.itch.io/one-second",
+    "youtubeUrl": "https://youtu.be/Mgl3LUjX77A"
+  },
+  {
+    "type": "game",
+    "title": "Warhound",
+    "year": "2018",
+    "description": "Top-down 2D shooter",
+    "imgUrl": "../project-images/Warhound.png",
+    "tools": ["Unity", "Gimp", "PixiTracker", "Bfxr"],
+    "bitbucketUrl": "https://bitbucket.org/smiracle/warhound",
+    "itchUrl": "https://stemir.itch.io/warhound",
+    "youtubeUrl": "https://youtu.be/2BgkftRvohA"
+  },
+  {
+    "type": "game",
+    "title": "Sauron Bowling",
+    "year": "2017",
+    "description": "Bowling & dark lord simulator",
+    "imgUrl": "../project-images/Sauron.png",
+    "tools": ["Unity"],
+    "bitbucketUrl": "https://bitbucket.org/smiracle/sauronbowling",
+    "itchUrl": "https://stemir.itch.io/sauron-bowling?secret=7WzvHr9fDhre69kxchPuYEk4k",
+    "youtubeUrl": "https://youtu.be/gRZDv-ehmRs"
+  },
+  {
+    "type": "game",
+    "title": "Rettis",
+    "year": "2017",
+    "description": "Tetris clone",
+    "imgUrl": "../project-images/Rettis.png",
+    "tools": ["Unity", "Gimp", "Bfxr"],
+    "bitbucketUrl": "https://bitbucket.org/smiracle/rettis",
+    "itchUrl": "https://stemir.itch.io/rettis?secret=FB9GYBw33JhbDlNOStSoZwSSk",
+    "youtubeUrl": "https://youtu.be/ru-dsgVNy0k"
+  },
+  {
+    "type": "game",
+    "title": "Block breaker",
+    "year": "2017",
+    "description": "Breakout clone",
+    "imgUrl": "../project-images/BlockBreaker.png",
+    "tools": ["Unity"],
+    "bitbucketUrl": "https://bitbucket.org/smiracle/blockbreaker",
+    "itchUrl": "https://stemir.itch.io/blockbreaker?secret=czarLWPm890XYqTzUhawxkeDYE",
+    "youtubeUrl": "https://youtu.be/5JhqcrcCb7E"
+  },
+  {
+    "type": "game",
+    "title": "Dragonstrike",
+    "year": "2016",
+    "description": "Tilemap generation & RPG",
+    "imgUrl": "../project-images/Dragonstrike.png",
+    "tools": ["Unity", "Photoshop", "Gimp"],
+    "bitbucketUrl": "https://bitbucket.org/smiracle/dragonstrike",
+    "youtubeUrl": "https://youtu.be/J1k-Zm45QAQ"
+  },
+  {
+    "type": "game",
+    "title": "Glitch Garden",
+    "year": "2015",
+    "description": "Plants vs. Zombies clone",
+    "imgUrl": "../project-images/GlitchGarden.png",
+    "tools": ["Unity"],
+    "bitbucketUrl": "https://bitbucket.org/smiracle/glitchgarden/overview",
+    "itchUrl": "https://stemir.itch.io/glitchgarden?secret=JLn6emYcrlCe6BCbFfnI0SUj4OI",
+    "youtubeUrl": "https://youtu.be/oUuOfgVKnrc"
+  },
+  {
+    "type": "game",
+    "title": "Lunk",
+    "year": "2016",
+    "description": "Multiplayer experiment",
+    "imgUrl": "../project-images/Lunk.png",
+    "tools": ["Unity", "Photon"],
+    "bitbucketUrl": "https://bitbucket.org/smiracle/lunk",
+    "youtubeUrl": "https://youtu.be/2tddXyIwhvk"
+  },
+  {
+    "type": "game",
+    "title": "Fractal",
+    "year": "2015",
+    "description": "Procedural object experiment",
+    "imgUrl": "../project-images/Fractal.png",
+    "tools": ["Unity"],
+    "bitbucketUrl": "https://bitbucket.org/smiracle/fractal",
+    "itchUrl": "https://stemir.itch.io/fractal?secret=lEse3P7sNjdv4264DKeFKYZbGg",
+    "youtubeUrl": "https://youtu.be/2GqVD5ZdkPI"
+  },
+  {
+    "type": "game",
+    "title": "Maze",
+    "year": "2015",
+    "description": "Randomly generated 3D maze",
+    "imgUrl": "../project-images/Maze.png",
+    "tools": ["Unity"],
+    "bitbucketUrl": "https://bitbucket.org/smiracle/maze",
+    "youtubeUrl": "https://youtu.be/UZGWjkSR8gE"
+  }
+]
