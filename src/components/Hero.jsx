@@ -14,9 +14,9 @@ const Hero = () => {
                   <span className="tagline">Hi, my name is</span>
                   <h1>{`Steven Miracle.`}</h1>
                   <h1 className="txt-rotate-header">I'm a Full-Stack Developer.</h1>
-                  <p className="tagline-white">
+                  <span className="tagline-white">
                     I specialize in developing scalable web services. I'm currently looking for a new role.
-                  </p>
+                  </span>
                 </div>
               );
             }}

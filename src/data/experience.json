@@ -1,4 +1,14 @@
 [
+    {
+    "jobtitle": "Software Engineer",
+    "companyUrl": "https://www.goodleap.com/",
+    "company": "GoodLeap",
+    "time": "Apr 2024 - May 2026",
+    "bullets": [
+        "Developed a rules-based workflow system for customers and salespeople including document uploads, API calls, and monitoring and messaging views that helped the business make informed decisions.",
+        "Built a text and email notification service with opt-in tracking and allow-lists so messages reached only opted-in users and approved destinations."
+    ]
+  },
   {
     "jobtitle": "Software Engineer",
     "companyUrl": "https://www.pixelberrystudios.com",

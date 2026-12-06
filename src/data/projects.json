@@ -3,12 +3,12 @@
     "type": "app",
     "title": "Fake Shop",
     "year": "2022",
-    "description": "A fake online retail store, uses a proxy API",
+    "description": "A fake online retail store, uses a proxy API and remote DB",
     "imgUrl": "../project-images/FakeShop.png",
-    "tools": ["React", "Express JS", "MongoDB", "Redux", "Heroku"],
-    "externalUrl": "https://stevens-fake-shop.herokuapp.com/",
+    "tools": ["React", "Express JS", "MongoDB", "Redux"],
+    "externalUrl": "https://fakeshop-3fbn.onrender.com/",
     "youtubeUrl": "https://youtu.be/hXMhZcbz9vY",
-    "bitbucketUrl": "https://bitbucket.org/smiracle/stevens-fake-shop/src/master/"
+    "githubUrl": "https://github.com/smiracle/fakeshop"
   },
   {
     "type": "app",
