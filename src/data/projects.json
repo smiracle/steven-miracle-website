@@ -27,7 +27,7 @@
     "year": "2023",
     "description": "Input the names of two people or characters to start a conversation",
     "imgUrl": "../project-images/InfiniteChatbot.png",
-    "tools": ["GPT-3", "Open AI API", "Typescript", "Express", "Heroku"],
+    "tools": ["ChatGPT API", "Typescript", "Express"],
     "youtubeUrl": "https://youtu.be/c-XNTeXzHqk",
     "externalUrl": "https://infinite-chatbot-e0f61aa19e07.herokuapp.com/",
     "githubUrl": "https://github.com/smiracle/chatgpt-experiment"
@@ -39,6 +39,7 @@
     "description": "E-commerce site for movies, uses fake SQL data, hosted by Azure",
     "imgUrl": "../project-images/EMovies.png",
     "tools": [".Net", "SQL", "Azure"],
+    "externalUrl": "https://emovies-smiracle-cqdeecava4ardtgw.westus3-01.azurewebsites.net/",
     "githubUrl": "https://github.com/smiracle/emovies",
     "youtubeUrl": "https://youtu.be/WdsQtkx8Ue4"
   },
