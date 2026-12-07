@@ -39,7 +39,7 @@
     "description": "E-commerce site for movies, uses fake SQL data, hosted by Azure",
     "imgUrl": "../project-images/EMovies.png",
     "tools": [".Net", "SQL", "Azure"],
-    "bitbucketUrl": "https://bitbucket.org/smiracle/emovies/src/master/",
+    "githubUrl": "https://github.com/smiracle/emovies",
     "youtubeUrl": "https://youtu.be/WdsQtkx8Ue4"
   },
   {
@@ -58,7 +58,7 @@
     "year": "2022",
     "description": "Search web app for a tabletop game with a responsive UI",
     "imgUrl": "../project-images/DnDSearch.png",
-    "tools": ["TypeScript", "React", "Netlify"],
+    "tools": ["TypeScript", "React"],
     "externalUrl": "https://react-dungeons-and-dragons.netlify.app/",
     "bitbucketUrl": "https://bitbucket.org/smiracle/reactdndapp/src/master/"
   },
@@ -87,9 +87,9 @@
     "year": "2022",
     "description": "Persistent todo list",
     "imgUrl": "../project-images/TodoList.png",
-    "tools": ["Express JS", "MongoDB", "Heroku"],
-    "externalUrl": "https://calm-cliffs-84232.herokuapp.com/",
-    "bitbucketUrl": "https://bitbucket.org/smiracle/todo-list/src/master/"
+    "tools": ["Express JS", "MongoDB"],
+    "externalUrl": "https://todo-list-1wj2.onrender.com/",
+    "githubUrl": "https://github.com/smiracle/todo-list"
   },
   {
     "type": "tool",
@@ -97,7 +97,7 @@
     "year": "2022",
     "description": "Ticket system front-end for task management",
     "imgUrl": "../project-images/Tickets.png",
-    "tools": ["TypeScript", "React", "Heroku"],
+    "tools": ["TypeScript", "React"],
     "externalUrl": "https://miracle-react-ticket-app.herokuapp.com/",
     "bitbucketUrl": "https://bitbucket.org/smiracle/reacttickets/src/master/"
   },
