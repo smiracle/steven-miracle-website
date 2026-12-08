@@ -2,19 +2,19 @@ import { useState, useEffect, useRef } from "react";
 import pdf from "../StevenMiracleResume.pdf";
 import logo from "../assets/img/s-logo.png";
 import linkedInIcon from "../assets/img/svg-linkedin.svg";
-import bitbucketIcon from "../assets/img/svg-bitbucket-white.svg";
+import itchIcon from "../assets/img/svg-itch-white.svg";
 import githubIcon from "../assets/img/svg-github-mark-white.svg";
 import hamburgerIcon from "../assets/img/svg-hamburger.svg";
 import closeIcon from "../assets/img/svg-close.svg";
 import UseOnClickOutside from "./UseOnClickOutside";
 import UseScrollDirection from "./UseScrollDirection";
 
-export const navIcons = [linkedInIcon, bitbucketIcon, githubIcon];
+export const navIcons = [linkedInIcon, githubIcon, itchIcon];
 
 export const socialUrls = [
   "https://www.linkedin.com/in/steven-miracle/",
-  "https://bitbucket.org/smiracle/workspace/repositories/",
-  "https://github.com/smiracle?tab=repositories",
+  "https://github.com/smiracle",
+  "https://stemir.itch.io/",
 ];
 
 function NavBar() {

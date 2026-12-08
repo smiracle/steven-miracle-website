@@ -27,14 +27,11 @@ const AboutMe = () => {
                         code to tesla.com. I've developed software for solar panel energy cost calculations nationwide,
                         a content management system for a major HR and finance corporation, and an insurance agency web
                         portal. My work has also extended to an enterprise-scale healthcare application at a startup,
-                        technical documentation at an Apple subsidiary, and leading protocol training courses at a
-                        network hardware company.
+                        and more lately developing home financing software at GoodLeap. I have a hobby of creating video games in my spare time - some are featured here.
                       </p>
-                      <p>My focus right now is on refining and broadening my knowledge and skills.</p>
+                      <p>My focus right now is on refining and broadening my knowledge and skills. I've also been busy updating this site after some time away.</p>
                       <p>Here are a few technologies I've been learning about recently:</p>
-                      <ul className="about-list">
-                        <li>TypeScript</li>
-                        <li>React</li>
+                      <ul className="about-list">                        
                         <li>Postgres</li>
                         <li>GraphQL</li>
                         <li>Docker</li>

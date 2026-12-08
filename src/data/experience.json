@@ -65,30 +65,5 @@
       "Designed the front-end of an enterprise web application using the .NET MVC framework and JavaScript.",
       "Constructed interfaces using controls such as grids, graphs, drop-downs, and calendars with agile workflow."
     ]
-  },
-  {
-    "jobtitle": "Instructional Technician",
-    "companyUrl": "https://www.livermoreschools.org/",
-    "company": "Livermore School District",
-    "time": "Sep 2011 - Dec 2012",
-    "bullets": [
-      "Established a file sharing server for students across campus, resulting in renewed enthusiasm among teachers and staff."
-    ]
-  },
-  {
-    "jobtitle": "Technical Writer",
-    "company": "FileMaker",
-    "time": "Jan 2010 - Jul 2010",
-    "bullets": [
-      "Verified and documented over 40 software errors and rewrote a popular tutorial, increasing product quality."
-    ]
-  },
-  {
-    "jobtitle": "Technical Trainer / Writer",
-    "company": "Force10 Networks",
-    "time": "Oct 2008 - Jun 2009",
-    "bullets": [
-      "Taught a rigorous networking certification course to over 20 professionals and rewrote three certification exams."
-    ]
   }
 ]

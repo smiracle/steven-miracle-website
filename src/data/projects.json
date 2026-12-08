@@ -12,6 +12,17 @@
   },
   {
     "type": "app",
+    "title": "E-Movies",
+    "year": "2022",
+    "description": "E-commerce site for movies, uses fake SQL data, hosted by Azure",
+    "imgUrl": "../project-images/EMovies.png",
+    "tools": [".Net", "SQL", "Azure"],
+    "externalUrl": "https://emovies-smiracle-cqdeecava4ardtgw.westus3-01.azurewebsites.net/",
+    "youtubeUrl": "https://youtu.be/WdsQtkx8Ue4",
+    "githubUrl": "https://github.com/smiracle/emovies"    
+  },
+  {
+    "type": "app",
     "title": "Video Game Price Lookup",
     "year": "2023",
     "description": "Android app for real video game price lookup",
@@ -19,30 +30,8 @@
     "tools": ["React Native", "Typescript"],
     "androidUrl": "https://www.upload-apk.com/eaLLN1xDtY4VwUU",
     "youtubeUrl": "https://youtu.be/tP6vZUNlBRM",
-    "bitbucketUrl": "https://bitbucket.org/smiracle/gamecollectreact/src/master/GameCollectReact/"
-  },
-  {
-    "type": "app",
-    "title": "Infinite Chatbot",
-    "year": "2023",
-    "description": "Input the names of two people or characters to start a conversation",
-    "imgUrl": "../project-images/InfiniteChatbot.png",
-    "tools": ["ChatGPT API", "Typescript", "Express"],
-    "youtubeUrl": "https://youtu.be/c-XNTeXzHqk",
-    "externalUrl": "https://infinite-chatbot-e0f61aa19e07.herokuapp.com/",
-    "githubUrl": "https://github.com/smiracle/chatgpt-experiment"
-  },
-  {
-    "type": "app",
-    "title": "E-Movies",
-    "year": "2022",
-    "description": "E-commerce site for movies, uses fake SQL data, hosted by Azure",
-    "imgUrl": "../project-images/EMovies.png",
-    "tools": [".Net", "SQL", "Azure"],
-    "externalUrl": "https://emovies-smiracle-cqdeecava4ardtgw.westus3-01.azurewebsites.net/",
-    "githubUrl": "https://github.com/smiracle/emovies",
-    "youtubeUrl": "https://youtu.be/WdsQtkx8Ue4"
-  },
+    "githubUrl": "https://github.com/smiracle/GameCollectReact"
+  }, 
   {
     "type": "app",
     "title": "Machine Learning: Snake",
@@ -61,7 +50,18 @@
     "imgUrl": "../project-images/DnDSearch.png",
     "tools": ["TypeScript", "React"],
     "externalUrl": "https://react-dungeons-and-dragons.netlify.app/",
-    "bitbucketUrl": "https://bitbucket.org/smiracle/reactdndapp/src/master/"
+    "githubUrl": "https://github.com/smiracle/react-dnd-search"
+  },
+  {
+    "type": "app",
+    "title": "Infinite Chatbot",
+    "year": "2023",
+    "description": "Input the names of two people or characters to start a conversation",
+    "imgUrl": "../project-images/InfiniteChatbot.png",
+    "tools": ["ChatGPT API", "Typescript", "Express"],
+    "youtubeUrl": "https://youtu.be/c-XNTeXzHqk",
+    "externalUrl": "https://infinite-chatbot-e0f61aa19e07.herokuapp.com/",
+    "githubUrl": "https://github.com/smiracle/chatgpt-experiment"
   },
   {
     "type": "tool",
@@ -108,9 +108,9 @@
     "year": "2024",
     "description": "Web-based clone of Minesweeper",
     "imgUrl": "../project-images/Minesweeper.png",
-    "tools": ["React", "Typescript", "Heroku"],
+    "tools": ["React", "Typescript"],
     "githubUrl": "https://github.com/smiracle/minesweeper",
-    "externalUrl": "https://minesweeper-react-2c76f7e4ea74.herokuapp.com/"
+    "externalUrl": "https://minesweeper-g072.onrender.com/"
   },
   {
     "type": "game",
