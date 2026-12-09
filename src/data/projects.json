@@ -101,7 +101,7 @@
     "tools": ["TypeScript", "React"],
     "externalUrl": "https://miracle-react-ticket-app.herokuapp.com/",
     "bitbucketUrl": "https://bitbucket.org/smiracle/reacttickets/src/master/"
-  },
+  },    
   {
     "type": "game",
     "title": "Minesweeper",
@@ -111,6 +111,33 @@
     "tools": ["React", "Typescript"],
     "githubUrl": "https://github.com/smiracle/minesweeper",
     "externalUrl": "https://minesweeper-g072.onrender.com/"
+  },
+  {
+    "type": "game",
+    "title": "Quiet Mountain",
+    "year": "2026",
+    "description": "First person horror game made in 3 weeks, very scary and downloadable.",
+    "imgUrl": "../project-images/QuietMountain.png",
+    "tools": ["Godot", "Blender"],
+    "itchUrl": "https://stemir.itch.io/quiet-mountain"
+  },
+  {
+    "type": "game",
+    "title": "Orcomation",
+    "year": "2026",
+    "description": "Automate things the correct way, with brute force! Made in 2 weeks. Plays in browser.",
+    "imgUrl": "../project-images/Orcomation.png",
+    "tools": ["Godot", "Aseprite"],
+    "itchUrl": "https://stemir.itch.io/orc-o-mation"
+  },
+    {
+    "type": "game",
+    "title": "Potluck",
+    "year": "2026",
+    "description": "Cooking game with 770+ unique recipe combinations. Made in 1 week. Plays in browser.",
+    "imgUrl": "../project-images/Potluck.png",
+    "tools": ["Unity", "Aseprite"],
+    "itchUrl": "https://stemir.itch.io/potluck"
   },
   {
     "type": "game",
