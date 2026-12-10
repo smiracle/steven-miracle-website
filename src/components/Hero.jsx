@@ -15,7 +15,7 @@ const Hero = () => {
                   <h1>{`Steven Miracle.`}</h1>
                   <h1 className="txt-rotate-header">I'm a Full-Stack Developer.</h1>
                   <span className="tagline-white">
-                    I specialize in developing scalable web services. I'm currently looking for a new role.
+                    I specialize in developing scalable web services. I'm currently looking for a new role - either remote or in-person near the Vancouver, WA area.
                   </span>
                 </div>
               );
