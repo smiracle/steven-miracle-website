@@ -99,8 +99,8 @@
     "description": "Ticket system front-end for task management",
     "imgUrl": "../project-images/Tickets.png",
     "tools": ["TypeScript", "React"],
-    "externalUrl": "https://miracle-react-ticket-app.herokuapp.com/",
-    "bitbucketUrl": "https://bitbucket.org/smiracle/reacttickets/src/master/"
+    "externalUrl": "https://6b1f0649b122ead3d970fc3d--react-tickets.netlify.app/",
+    "githubUrl": "https://github.com/smiracle/react-tickets"
   },    
   {
     "type": "game",
