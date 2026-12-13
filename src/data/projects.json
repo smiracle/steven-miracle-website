@@ -99,7 +99,7 @@
     "description": "Ticket system front-end for task management",
     "imgUrl": "../project-images/Tickets.png",
     "tools": ["TypeScript", "React"],
-    "externalUrl": "https://6b1f0649b122ead3d970fc3d--react-tickets.netlify.app/",
+    "externalUrl": "https://react-tickets.netlify.app/",
     "githubUrl": "https://github.com/smiracle/react-tickets"
   },    
   {
