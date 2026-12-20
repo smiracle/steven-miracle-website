@@ -94,13 +94,23 @@
   },
   {
     "type": "tool",
-    "title": "Workflow Ticket App",
+    "title": "React Ticket App",
     "year": "2022",
     "description": "Ticket system front-end for task management",
     "imgUrl": "../project-images/Tickets.png",
     "tools": ["TypeScript", "React"],
     "externalUrl": "https://react-tickets.netlify.app/",
     "githubUrl": "https://github.com/smiracle/react-tickets"
+  },    
+    {
+    "type": "tool",
+    "title": "Angular Ticket App",
+    "year": "2026",
+    "description": "Duplicate ticket system in Angular",
+    "imgUrl": "../project-images/AngularTickets.png",
+    "tools": ["TypeScript", "Angular"],
+    "externalUrl": "https://angular-tickets.netlify.app/",
+    "githubUrl": "https://github.com/smiracle/angular-tickets"
   },    
   {
     "type": "game",
