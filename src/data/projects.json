@@ -80,7 +80,7 @@
     "description": "Web scraper that gathers video game pricing data",
     "imgUrl": "../project-images/PriceChartingScraper.png",
     "tools": ["Python", "Selenium"],
-    "bitbucketUrl": "https://bitbucket.org/smiracle/pricechartingscrapertool/src/master/"
+    "githubUrl": "https://github.com/smiracle/price-charting-scraper"
   },
   {
     "type": "tool",
